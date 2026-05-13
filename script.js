@@ -24,11 +24,15 @@ if(email===""){
     errorMessage.innerHTML = "email address is required!";
     return ;
 }
-
+if(password===""){
+    errorMessage.innerHTML = "Password required";
+    return;
+}
 if(password.length < 6){
     errorMessage.innerHTML = "password must be at least 6 characters long!";
     return;
 }
+
 
 //success message
 alert("Form submitted successfully")
