@@ -17,20 +17,46 @@ errorMessage.innerHTML = "";
 //validating logins
 if(username === ""){
     errorMessage.innerHTML = "username is required!";
-    return;
+   
+
+     setTimeout(function() {
+     errorMessage.style.display = "none";
+    }, 5000);
+
+     return;
 }
 
 if(email===""){
     errorMessage.innerHTML = "email address is required!";
+    
+
+     setTimeout(function() {
+     errorMessage.style.display = "none";
+    }, 5000);
+
     return ;
+
 }
 if(password===""){
     errorMessage.innerHTML = "Password required";
-    return;
+    
+
+     setTimeout(function() {
+     errorMessage.style.display = "none";
+    }, 5000);
+
+    return ;
 }
 if(password.length < 6){
     errorMessage.innerHTML = "password must be at least 6 characters long!";
-    return;
+    
+
+     setTimeout(function() {
+     errorMessage.style.display = "none";
+    }, 5000);
+
+    return ;
+
 }
 
 
